@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "slug": "shortkit",
+    "name": "shortkit",
+    "one_liner": "Media infra for consumer apps",
+    "batch": "Winter 2026",
+    "team_size": 3,
+    "locations": "Remote",
+    "website": "https://www.shortkit.dev",
+    "email": "founders@shortkit.dev",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "illuminant-surgical",
+    "name": "Illuminant Surgical",
+    "one_liner": "A new way of seeing inside the human body.",
+    "batch": "Summer 2022",
+    "team_size": 11,
+    "locations": "Los Angeles, CA, USA",
+    "website": "https://www.illuminant.ai",
+    "email": "founders@illuminant.ai",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "scout-2",
+    "name": "Scout",
+    "one_liner": "The smart testing platform that unlocks digital health at home.",
+    "batch": "Winter 2022",
+    "team_size": 12,
+    "locations": "San Francisco, CA, USA",
+    "website": "http://scouthealth.com",
+    "email": "hello@scouthealth.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "yhangry",
+    "name": "yhangry",
+    "one_liner": "Marketplace for private chefs",
+    "batch": "Winter 2022",
+    "team_size": 12,
+    "locations": "London, England, United Kingdom",
+    "website": "http://www.yhangry.com",
+    "email": "info@yhangry.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "albiware-inc",
+    "name": "Albiware Inc.",
+    "one_liner": "B2B SaaS for insurance damage repair contractors. ",
+    "batch": "Summer 2022",
+    "team_size": 12,
+    "locations": "Downers Grove, IL, USA",
+    "website": "https://www.albiware.com",
+    "email": "support@albiware.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "typewise",
+    "name": "Typewise",
+    "one_liner": "Customer service AI that resolves requests end-to-end.",
+    "batch": "Summer 2022",
+    "team_size": 12,
+    "locations": "Zürich, ZH, Switzerland",
+    "website": "https://typewise.app",
+    "email": "support@typewise.app",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "bemlo",
+    "name": "Bemlo",
+    "one_liner": "AI-native scheduling and workforce management platform for healthcare",
+    "batch": "Winter 2022",
+    "team_size": 13,
+    "locations": "Stockholm, Stockholm County, Sweden",
+    "website": "https://www.bemlo.com/en",
+    "email": "info@bemlo.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "velt",
+    "name": "Velt",
+    "one_liner": "SDK for adding an agent and human governance layer to your product",
+    "batch": "Winter 2022",
+    "team_size": 15,
+    "locations": "San Francisco, CA, USA",
+    "website": "https://velt.dev",
+    "email": "careers@velt.dev",
+    "email_type": "hr",
+    "draftTries": 1
+  },
+  {
+    "slug": "cogram",
+    "name": "Cogram",
+    "one_liner": "The AI Platform for Architects and Engineers",
+    "batch": "Winter 2022",
+    "team_size": 15,
+    "locations": "New York City, NY, USA",
+    "website": "https://cogram.com",
+    "email": "hi@cogram.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "offbeast",
+    "name": "Offbeast",
+    "one_liner": "We make plant-based steaks with an authentic texture",
+    "batch": "Winter 2022",
+    "team_size": 15,
+    "locations": "New York City, NY, USA",
+    "website": "https://www.offbeast.com",
+    "email": "insa@offbeast.com",
+    "email_type": "contact",
+    "draftTries": 1
+  }
+]
