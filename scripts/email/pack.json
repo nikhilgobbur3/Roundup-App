@@ -9,7 +9,7 @@
     "website": "https://www.shortkit.dev",
     "email": "founders@shortkit.dev",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "illuminant-surgical",
@@ -21,7 +21,7 @@
     "website": "https://www.illuminant.ai",
     "email": "founders@illuminant.ai",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "scout-2",
@@ -33,7 +33,7 @@
     "website": "http://scouthealth.com",
     "email": "hello@scouthealth.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "yhangry",
@@ -45,7 +45,7 @@
     "website": "http://www.yhangry.com",
     "email": "info@yhangry.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "albiware-inc",
@@ -57,7 +57,7 @@
     "website": "https://www.albiware.com",
     "email": "support@albiware.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "typewise",
@@ -69,7 +69,7 @@
     "website": "https://typewise.app",
     "email": "support@typewise.app",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "bemlo",
@@ -81,7 +81,7 @@
     "website": "https://www.bemlo.com/en",
     "email": "info@bemlo.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "velt",
@@ -93,7 +93,7 @@
     "website": "https://velt.dev",
     "email": "careers@velt.dev",
     "email_type": "hr",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "cogram",
@@ -105,7 +105,7 @@
     "website": "https://cogram.com",
     "email": "hi@cogram.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "offbeast",
@@ -117,6 +117,6 @@
     "website": "https://www.offbeast.com",
     "email": "insa@offbeast.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   }
 ]
