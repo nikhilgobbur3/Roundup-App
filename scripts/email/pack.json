@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "slug": "cofactr",
+    "name": "Cofactr",
+    "one_liner": "AI-Powered Electronics Supply Chain Infrastructure",
+    "batch": "Winter 2022",
+    "team_size": 15,
+    "locations": "New York City, NY, USA; New York, NY, USA",
+    "website": "https://www.cofactr.com",
+    "email": "sales@cofactr.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "bitstack",
+    "name": "Bitstack",
+    "one_liner": "All things money, with better money",
+    "batch": "Summer 2022",
+    "team_size": 16,
+    "locations": "Paris, Île-de-France, France",
+    "website": "https://www.bitstack-app.com",
+    "email": "hello@bitstack-app.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "trackingplan",
+    "name": "Trackingplan",
+    "one_liner": "Automated QA for your Digital Analytics",
+    "batch": "Winter 2022",
+    "team_size": 17,
+    "locations": "Barcelona, CT, Spain; CT, Spain; Remote",
+    "website": "https://trackingplan.com",
+    "email": "support@trackingplan.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "seabound",
+    "name": "Seabound",
+    "one_liner": "Carbon capture equipment for ships",
+    "batch": "Winter 2022",
+    "team_size": 18,
+    "locations": "London, England, United Kingdom",
+    "website": "http://seabound.co",
+    "email": "careers@seabound.co",
+    "email_type": "hr",
+    "draftTries": 1
+  },
+  {
+    "slug": "reforged-labs",
+    "name": "Reforged Labs",
+    "one_liner": "Turn intuition into insights, in minutes",
+    "batch": "Winter 2022",
+    "team_size": 19,
+    "locations": "Boston, MA, USA",
+    "website": "https://reforgedlabs.com",
+    "email": "robert@reforgedlabs.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "selia",
+    "name": "Selia",
+    "one_liner": "Selia is an online platform connecting individuals with top-quality…",
+    "batch": "Winter 2022",
+    "team_size": 20,
+    "locations": "Miami, FL, USA; Bogotá, Bogotá, Colombia",
+    "website": "https://www.selia.co",
+    "email": "hola@selia.co",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "gym-class",
+    "name": "Gym Class",
+    "one_liner": "Connecting the world by simulating it",
+    "batch": "Winter 2022",
+    "team_size": 20,
+    "locations": "San Francisco, CA, USA; Remote",
+    "website": "https://gymclass.com",
+    "email": "support@gymclass.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "medplum",
+    "name": "Medplum",
+    "one_liner": "API first electronic health record (EHR) that is open source",
+    "batch": "Summer 2022",
+    "team_size": 20,
+    "locations": "San Francisco, CA, USA",
+    "website": "https://www.medplum.com",
+    "email": "careers@medplum.com",
+    "email_type": "hr",
+    "draftTries": 1
+  },
+  {
+    "slug": "devyce",
+    "name": "Devyce",
+    "one_liner": "The global mobile network for business. ",
+    "batch": "Summer 2022",
+    "team_size": 20,
+    "locations": "London, England, United Kingdom",
+    "website": "https://devyce.com",
+    "email": "support@devyce.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "newscatcher",
+    "name": "NewsCatcher",
+    "one_liner": "Turning the web into a structured database of real world events.",
+    "batch": "Summer 2022",
+    "team_size": 22,
+    "locations": "Kyiv, Ukraine; Remote",
+    "website": "https://newscatcherapi.com",
+    "email": "support@newscatcherapi.com",
+    "email_type": "contact",
+    "draftTries": 1
+  }
+]
