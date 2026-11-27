@@ -9,7 +9,7 @@
     "website": "https://www.cofactr.com",
     "email": "sales@cofactr.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "bitstack",
@@ -21,7 +21,7 @@
     "website": "https://www.bitstack-app.com",
     "email": "hello@bitstack-app.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "trackingplan",
@@ -33,7 +33,7 @@
     "website": "https://trackingplan.com",
     "email": "support@trackingplan.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "seabound",
@@ -45,7 +45,7 @@
     "website": "http://seabound.co",
     "email": "careers@seabound.co",
     "email_type": "hr",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "reforged-labs",
@@ -57,7 +57,7 @@
     "website": "https://reforgedlabs.com",
     "email": "robert@reforgedlabs.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "selia",
@@ -69,7 +69,7 @@
     "website": "https://www.selia.co",
     "email": "hola@selia.co",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "gym-class",
@@ -81,7 +81,7 @@
     "website": "https://gymclass.com",
     "email": "support@gymclass.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "medplum",
@@ -93,7 +93,7 @@
     "website": "https://www.medplum.com",
     "email": "careers@medplum.com",
     "email_type": "hr",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "devyce",
@@ -105,7 +105,7 @@
     "website": "https://devyce.com",
     "email": "support@devyce.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "newscatcher",
@@ -117,6 +117,6 @@
     "website": "https://newscatcherapi.com",
     "email": "support@newscatcherapi.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   }
 ]
