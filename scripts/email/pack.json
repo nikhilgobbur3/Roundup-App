@@ -9,7 +9,7 @@
     "website": "https://www.serifhealth.com",
     "email": "info@serifhealth.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "iomete",
@@ -21,7 +21,7 @@
     "website": "https://www.iomete.com",
     "email": "careers@iomete.com",
     "email_type": "hr",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "wyvern",
@@ -33,7 +33,7 @@
     "website": "http://www.wyvern.space",
     "email": "hiring@wyvern.space",
     "email_type": "hr",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "metriport",
@@ -45,7 +45,7 @@
     "website": "https://metriport.com",
     "email": "contact@metriport.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "munily",
@@ -57,7 +57,7 @@
     "website": "https://munily.com",
     "email": "info@munily.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "digi",
@@ -69,7 +69,7 @@
     "website": "https://www.digitech.la",
     "email": "info@digitech.la",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "curacel",
@@ -81,7 +81,7 @@
     "website": "https://curacel.co",
     "email": "partnerships@curacel.co",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "dojah-inc",
@@ -93,7 +93,7 @@
     "website": "https://www.dojah.io",
     "email": "support@dojah.io",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "lancedb",
@@ -105,7 +105,7 @@
     "website": "https://lancedb.com",
     "email": "support@lancedb.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "kamion",
@@ -117,6 +117,6 @@
     "website": "https://www.kamion.co",
     "email": "info@kamion.co",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   }
 ]
