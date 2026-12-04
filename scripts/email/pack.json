@@ -9,7 +9,7 @@
     "website": "https://infinite.net",
     "email": "careers@infinite.dev",
     "email_type": "hr",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "unravel-carbon",
@@ -21,7 +21,7 @@
     "website": "http://unravelcarbon.com",
     "email": "hello@unravelcarbon.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "vobi",
@@ -33,7 +33,7 @@
     "website": "https://www.vobi.com.br",
     "email": "contato@vobi.com.br",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "arintra",
@@ -45,7 +45,7 @@
     "website": "https://www.arintra.com",
     "email": "info@arintra.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "mergent",
@@ -57,7 +57,7 @@
     "website": "https://mergent.co",
     "email": "support@mergent.co",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "greywing",
@@ -69,7 +69,7 @@
     "website": "https://www.grey-wing.com",
     "email": "operations@grey-wing.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "auricle",
@@ -81,7 +81,7 @@
     "website": "https://auricle.com",
     "email": "info@auricle.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "jetdocs",
@@ -93,7 +93,7 @@
     "website": "https://jetdocs.io",
     "email": "support@jetdocs.io",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "geostar",
@@ -105,7 +105,7 @@
     "website": "https://www.geostar.ai",
     "email": "hello@geostar.ai",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "alrighty",
@@ -117,6 +117,6 @@
     "website": "https://alrighty.me",
     "email": "support@alrighty.me",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   }
 ]
