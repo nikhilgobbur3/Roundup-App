@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "slug": "buoyant-aero",
+    "name": "Buoyant Aero",
+    "one_liner": "Bringing back blimps",
+    "batch": "Summer 2021",
+    "team_size": 2,
+    "locations": "New York City, NY, USA",
+    "website": "https://www.buoyant.aero",
+    "email": "hello@buoyant.aero",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "strideq",
+    "name": "StrideQ",
+    "one_liner": "Automated phone ordering system for restaurants",
+    "batch": "Summer 2021",
+    "team_size": 2,
+    "locations": "San Francisco, CA, USA; Mountain View, CA, USA; Remote",
+    "website": "https://strideq.com",
+    "email": "success@strideq.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "lion-pose",
+    "name": "Lion Pose",
+    "one_liner": "Clinical skincare tested on diverse skin, now available in Sephora.",
+    "batch": "Winter 2021",
+    "team_size": 3,
+    "locations": "San Francisco, CA, USA; Los Angeles, CA, USA; Remote",
+    "website": "http://www.lionpose.com",
+    "email": "hi@lionpose.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "curvenote",
+    "name": "Curvenote",
+    "one_liner": "Communication and publishing tools for scientists",
+    "batch": "Winter 2021",
+    "team_size": 3,
+    "locations": "Calgary, AB, Canada; Remote",
+    "website": "https://curvenote.com",
+    "email": "support@curvenote.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "pangea-app",
+    "name": "Pangea.app",
+    "one_liner": "Hire Fractional Marketing + Design Talent ",
+    "batch": "Winter 2021",
+    "team_size": 3,
+    "locations": "New York City, NY, USA; Providence, RI, USA; Remote",
+    "website": "https://www.pangea.app",
+    "email": "support@pangea.app",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "flowly",
+    "name": "Flowly",
+    "one_liner": "Our mobile app reduces chronic pain for 100 million Americans. ",
+    "batch": "Summer 2021",
+    "team_size": 3,
+    "locations": "Los Angeles, CA, USA",
+    "website": "https://www.flowly.world",
+    "email": "contact@flowly.world",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "hirebolt",
+    "name": "Hirebolt",
+    "one_liner": "AI engineering capacity. Made simple. ⚡️",
+    "batch": "Summer 2021",
+    "team_size": 3,
+    "locations": "London, England, United Kingdom",
+    "website": "https://hirebolt.com",
+    "email": "info@hirebolt.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "therify",
+    "name": "Therify",
+    "one_liner": "Inclusive mental healthcare for companies",
+    "batch": "Summer 2021",
+    "team_size": 3,
+    "locations": "Remote",
+    "website": "https://www.therify.co",
+    "email": "hello@therify.co",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "firstsupport-ai",
+    "name": "FirstSupport.ai",
+    "one_liner": "AI Assistant for Customer Support",
+    "batch": "Winter 2021",
+    "team_size": 4,
+    "locations": "Bandung, West Java, Indonesia; Remote",
+    "website": "https://firstsupport.ai",
+    "email": "hi@firstsupport.ai",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "hyperbrowser",
+    "name": "Hyperbrowser",
+    "one_liner": "Web infra for AI agents",
+    "batch": "Summer 2021",
+    "team_size": 4,
+    "locations": "San Francisco, CA, USA",
+    "website": "https://hyperbrowser.ai",
+    "email": "info@hyperbrowser.ai",
+    "email_type": "contact",
+    "draftTries": 1
+  }
+]
