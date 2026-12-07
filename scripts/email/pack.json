@@ -9,7 +9,7 @@
     "website": "https://www.buoyant.aero",
     "email": "hello@buoyant.aero",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "strideq",
@@ -21,7 +21,7 @@
     "website": "https://strideq.com",
     "email": "success@strideq.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "lion-pose",
@@ -33,7 +33,7 @@
     "website": "http://www.lionpose.com",
     "email": "hi@lionpose.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "curvenote",
@@ -45,7 +45,7 @@
     "website": "https://curvenote.com",
     "email": "support@curvenote.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "pangea-app",
@@ -57,7 +57,7 @@
     "website": "https://www.pangea.app",
     "email": "support@pangea.app",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "flowly",
@@ -69,7 +69,7 @@
     "website": "https://www.flowly.world",
     "email": "contact@flowly.world",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "hirebolt",
@@ -81,7 +81,7 @@
     "website": "https://hirebolt.com",
     "email": "info@hirebolt.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "therify",
@@ -93,7 +93,7 @@
     "website": "https://www.therify.co",
     "email": "hello@therify.co",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "firstsupport-ai",
@@ -105,7 +105,7 @@
     "website": "https://firstsupport.ai",
     "email": "hi@firstsupport.ai",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "hyperbrowser",
@@ -117,6 +117,6 @@
     "website": "https://hyperbrowser.ai",
     "email": "info@hyperbrowser.ai",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   }
 ]
