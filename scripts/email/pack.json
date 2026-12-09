@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "slug": "increase",
+    "name": "Increase",
+    "one_liner": "API-first banking for ambitious technology companies.",
+    "batch": "Summer 2020",
+    "team_size": 40,
+    "locations": "Bend, OR, USA",
+    "website": "https://increase.com",
+    "email": "sales@increase.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "digibuild-resilience",
+    "name": "DigiBuild Resilience",
+    "one_liner": "Physical AI solutions that Protect What We Build.",
+    "batch": "Summer 2021",
+    "team_size": 4,
+    "locations": "Miami, FL, USA",
+    "website": "https://digibuild.com",
+    "email": "info@digibuild.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "infiuss-health",
+    "name": "Infiuss Health",
+    "one_liner": "2 sided Marketplace for accelerating medical research",
+    "batch": "Summer 2021",
+    "team_size": 4,
+    "locations": "San Francisco, CA, USA; LA, Nigeria",
+    "website": "https://infiuss.com",
+    "email": "u003edinma@infiuss.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "cellchorus",
+    "name": "CellChorus",
+    "one_liner": "The dynamic single-cell analysis company",
+    "batch": "Summer 2021",
+    "team_size": 4,
+    "locations": "Houston, TX, USA",
+    "website": "https://cellchorus.com",
+    "email": "timing@cellchorus.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "sfa-therapeutics-inc",
+    "name": "SFA Therapeutics",
+    "one_liner": "Regulating the immune system to block cancer & autoimmune diseases",
+    "batch": "Summer 2021",
+    "team_size": 4,
+    "locations": "Philadelphia, PA, USA",
+    "website": "https://sfatherapeutics.com",
+    "email": "info@sfatherapeutics.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "simplify",
+    "name": "Simplify",
+    "one_liner": "Helping a billion people build their dream career",
+    "batch": "Winter 2021",
+    "team_size": 5,
+    "locations": "San Francisco, CA, USA",
+    "website": "https://simplify.jobs",
+    "email": "support@simplify.jobs",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "artillery",
+    "name": "Artillery",
+    "one_liner": "The complete production quality platform. AI-powered E2E testing,…",
+    "batch": "Summer 2021",
+    "team_size": 5,
+    "locations": "Limerick, County Limerick, Ireland; Remote",
+    "website": "https://www.artillery.io",
+    "email": "support@artillery.io",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "snapcalorie",
+    "name": "SnapCalorie",
+    "one_liner": "Single photo nutrition tracking.",
+    "batch": "Summer 2021",
+    "team_size": 5,
+    "locations": "New York City, NY, USA; Washington, DC, USA",
+    "website": "https://www.snapcalorie.com",
+    "email": "help@snapcalorie.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "whalesync",
+    "name": "Whalesync",
+    "one_liner": "Two-way sync for your CRM, spreadsheets, database, and website",
+    "batch": "Summer 2021",
+    "team_size": 5,
+    "locations": "Saint Petersburg, FL, USA; Remote",
+    "website": "https://www.whalesync.com/?utm_source=ycombinator&utm_medium=directory&utm_campaign=listing&utm_content=website",
+    "email": "hello@whalesync.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "protex-ai",
+    "name": "Protex AI",
+    "one_liner": "Computer vision that makes the industrial workplace, safer",
+    "batch": "Summer 2021",
+    "team_size": 5,
+    "locations": "Limerick, County Limerick, Ireland",
+    "website": "https://www.protex.ai",
+    "email": "info@protex.ai",
+    "email_type": "contact",
+    "draftTries": 1
+  }
+]
