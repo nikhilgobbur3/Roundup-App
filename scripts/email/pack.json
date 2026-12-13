@@ -9,7 +9,7 @@
     "website": "https://lightly.ai",
     "email": "info@lightly.ai",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "beau",
@@ -21,7 +21,7 @@
     "website": "https://beau.to",
     "email": "hello@beau.to",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "haystack",
@@ -33,7 +33,7 @@
     "website": "https://usehaystack.io",
     "email": "sales@usehaystack.io",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "flow-club",
@@ -45,7 +45,7 @@
     "website": "https://www.flow.club",
     "email": "help@flow.club",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "rinse",
@@ -57,7 +57,7 @@
     "website": "http://www.rinse.dental",
     "email": "hello@rinse.dental",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "redbean",
@@ -69,7 +69,7 @@
     "website": "https://redbean.ai",
     "email": "help@redbean.ai",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "matidor-com",
@@ -81,7 +81,7 @@
     "website": "https://matidor.com",
     "email": "hiring@matidor.com",
     "email_type": "hr",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "getdot",
@@ -93,7 +93,7 @@
     "website": "https://getdot.ai",
     "email": "hi@getdot.ai",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "orderli",
@@ -105,7 +105,7 @@
     "website": "https://orderli.com/en",
     "email": "hello@orderli.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "medium-biosciences",
@@ -117,6 +117,6 @@
     "website": "http://medium.bio",
     "email": "founders@medium.bio",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   }
 ]
