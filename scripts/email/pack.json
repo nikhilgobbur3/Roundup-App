@@ -9,7 +9,7 @@
     "website": "https://www.gradia.com",
     "email": "info@gradia.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "arpio",
@@ -21,7 +21,7 @@
     "website": "https://arpio.io",
     "email": "info@arpio.io",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "sitenna",
@@ -33,7 +33,7 @@
     "website": "http://www.sitenna.com",
     "email": "sales.inbound@sitenna.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "axiom-ai",
@@ -45,7 +45,7 @@
     "website": "https://axiom.ai",
     "email": "support@axiom.ai",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "biodock",
@@ -57,7 +57,7 @@
     "website": "https://www.biodock.ai",
     "email": "sales@biodock.ai",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "rejoy-health",
@@ -69,7 +69,7 @@
     "website": "https://www.rejoyhealth.com",
     "email": "hello@rejoyhealth.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "endla",
@@ -81,7 +81,7 @@
     "website": "https://endla.com",
     "email": "careers@endla.com",
     "email_type": "hr",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "text-blaze",
@@ -93,7 +93,7 @@
     "website": "https://blaze.today",
     "email": "support@blaze.today",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "pirouette-pharma",
@@ -105,7 +105,7 @@
     "website": "https://www.pirouettepharma.com",
     "email": "info@pirouettepharma.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "sirka",
@@ -117,6 +117,6 @@
     "website": "https://www.sirka.io",
     "email": "contact@sirka.co.id",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   }
 ]
