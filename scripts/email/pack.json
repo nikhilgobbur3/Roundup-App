@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "slug": "arzana",
+    "name": "Arzana",
+    "one_liner": "Adaptive AI built for manufacturers",
+    "batch": "Spring 2026",
+    "team_size": 15,
+    "locations": "New York City, NY, USA",
+    "website": "https://www.arzana.com",
+    "email": "careers@arzana.com",
+    "email_type": "hr",
+    "draftTries": 1
+  },
+  {
+    "slug": "forfeit",
+    "name": "Forfeit",
+    "one_liner": "App that takes your money if you don't complete your habits",
+    "batch": "Winter 2023",
+    "team_size": 2,
+    "locations": "New York City, NY, USA; Remote",
+    "website": "https://www.forfeit.app",
+    "email": "support@forfeit.app",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "greaseboss",
+    "name": "GreaseBoss",
+    "one_liner": "GreaseBoss verifes industrial machinery is greased correctly",
+    "batch": "Winter 2021",
+    "team_size": 10,
+    "locations": "Sunshine Coast, QLD, Australia",
+    "website": "https://www.greaseboss.com.au",
+    "email": "sales@greaseboss.com.au",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "tiriel-ai",
+    "name": "Tiriel AI",
+    "one_liner": "The AI workforce for freight dispatch",
+    "batch": "Summer 2021",
+    "team_size": 10,
+    "locations": "San Francisco, CA, USA",
+    "website": "https://tiriel.ai",
+    "email": "hello@tiriel.ai",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "momo-medical",
+    "name": "Momo Medical",
+    "one_liner": "We help nurses in nursing homes to be 30% more effective",
+    "batch": "Summer 2021",
+    "team_size": 10,
+    "locations": "Delft, ZH, Netherlands; San Francisco, CA, USA",
+    "website": "https://www.momomedical.com",
+    "email": "career@momomedical.com",
+    "email_type": "hr",
+    "draftTries": 1
+  },
+  {
+    "slug": "cafe",
+    "name": "Café",
+    "one_liner": "Your Workplace Engagement Hub",
+    "batch": "Summer 2021",
+    "team_size": 10,
+    "locations": "Paris, Île-de-France, France",
+    "website": "https://at.cafe",
+    "email": "contact@at.cafe",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "legion-health",
+    "name": "Legion Health",
+    "one_liner": "Autonomous medical care",
+    "batch": "Summer 2021",
+    "team_size": 11,
+    "locations": "San Francisco, CA, USA",
+    "website": "https://legionhealth.com",
+    "email": "support@legionhealth.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "tenyks",
+    "name": "Tenyks",
+    "one_liner": "The World's Most Versatile Video Answering Engine ",
+    "batch": "Summer 2021",
+    "team_size": 11,
+    "locations": "Sofia City Province, Bulgaria; Remote",
+    "website": "http://tenyks.ai",
+    "email": "info@tenyks.ai",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "weweb-io",
+    "name": "weweb.io",
+    "one_liner": "WeWeb is the AI app builder your IT team will approve.",
+    "batch": "Winter 2021",
+    "team_size": 12,
+    "locations": "Paris, Île-de-France, France",
+    "website": "https://www.weweb.io",
+    "email": "contact@weweb.io",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "measured",
+    "name": "Measured",
+    "one_liner": "Telemedicine platform for chronic conditions like obesity",
+    "batch": "Winter 2021",
+    "team_size": 12,
+    "locations": "New York City, NY, USA; New York, NY, USA",
+    "website": "https://trymeasured.com",
+    "email": "careteam@trymeasured.com",
+    "email_type": "contact",
+    "draftTries": 1
+  }
+]
