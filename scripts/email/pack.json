@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "slug": "machine26",
+    "name": "Machine26",
+    "one_liner": "Marketplace for construction machines",
+    "batch": "Winter 2021",
+    "team_size": 12,
+    "locations": "Berlin, Berlin, Germany",
+    "website": "https://www.machine26.com",
+    "email": "info@machine26.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "svix",
+    "name": "Svix",
+    "one_liner": "Enterprise ready webhooks service, open-source and in the cloud",
+    "batch": "Winter 2021",
+    "team_size": 12,
+    "locations": "San Francisco, CA, USA",
+    "website": "https://www.svix.com",
+    "email": "sales@svix.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "my-nextderma",
+    "name": "My NextDerma",
+    "one_liner": "Dermatology telehealth app for LatAm",
+    "batch": "Winter 2021",
+    "team_size": 12,
+    "locations": "Zapopan, Jal., Mexico",
+    "website": "https://mynextderma.com",
+    "email": "contacto@mynextderma.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "kaya",
+    "name": "Kaya",
+    "one_liner": "Marketing agency for startups: 10x cheaper, better and faster",
+    "batch": "Summer 2021",
+    "team_size": 12,
+    "locations": "London, England, United Kingdom; Remote",
+    "website": "https://www.usekaya.com",
+    "email": "hello@usekaya.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "waydev",
+    "name": "Waydev",
+    "one_liner": "Engineering intelligence for AI transformation",
+    "batch": "Winter 2021",
+    "team_size": 13,
+    "locations": "Bucharest, Romania; Remote",
+    "website": "https://waydev.co",
+    "email": "contact@waydev.co",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "strive-math",
+    "name": "Strive Math",
+    "one_liner": "Online Coding School for Kids 8-16",
+    "batch": "Summer 2021",
+    "team_size": 13,
+    "locations": "Singapore, Singapore; Remote",
+    "website": "https://www.strivemath.com",
+    "email": "hello@strivemath.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "mayan",
+    "name": "Mayan",
+    "one_liner": "A growth automation platform for Amazon sellers",
+    "batch": "Winter 2021",
+    "team_size": 14,
+    "locations": "Las Vegas, NV, USA; Remote",
+    "website": "https://www.mayan.co",
+    "email": "info@mayan.co",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "palettehq",
+    "name": "PaletteHQ",
+    "one_liner": "Manage sales commissions and sales performance",
+    "batch": "Summer 2021",
+    "team_size": 14,
+    "locations": "GE, Switzerland; Paris, Île-de-France, France; Remote",
+    "website": "https://palettehq.com/en",
+    "email": "contact@palettehq.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "warpbuild",
+    "name": "WarpBuild",
+    "one_liner": "Accelerate software development with WarpBuild's 10x faster CI infra.",
+    "batch": "Summer 2021",
+    "team_size": 14,
+    "locations": "San Francisco, CA, USA; Remote",
+    "website": "https://www.warpbuild.com",
+    "email": "support@warpbuild.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "modernloop",
+    "name": "ModernLoop",
+    "one_liner": "ModernLoop helps teams automate and streamline recruiting operations",
+    "batch": "Winter 2021",
+    "team_size": 15,
+    "locations": "San Francisco, CA, USA; San Mateo, CA, USA",
+    "website": "http://modernloop.io",
+    "email": "lydia@modernloop.io",
+    "email_type": "contact",
+    "draftTries": 1
+  }
+]
