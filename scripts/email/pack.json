@@ -9,7 +9,7 @@
     "website": "https://www.machine26.com",
     "email": "info@machine26.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "svix",
@@ -21,7 +21,7 @@
     "website": "https://www.svix.com",
     "email": "sales@svix.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "my-nextderma",
@@ -33,7 +33,7 @@
     "website": "https://mynextderma.com",
     "email": "contacto@mynextderma.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "kaya",
@@ -45,7 +45,7 @@
     "website": "https://www.usekaya.com",
     "email": "hello@usekaya.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "waydev",
@@ -57,7 +57,7 @@
     "website": "https://waydev.co",
     "email": "contact@waydev.co",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "strive-math",
@@ -69,7 +69,7 @@
     "website": "https://www.strivemath.com",
     "email": "hello@strivemath.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "mayan",
@@ -81,7 +81,7 @@
     "website": "https://www.mayan.co",
     "email": "info@mayan.co",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "palettehq",
@@ -93,7 +93,7 @@
     "website": "https://palettehq.com/en",
     "email": "contact@palettehq.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "warpbuild",
@@ -105,7 +105,7 @@
     "website": "https://www.warpbuild.com",
     "email": "support@warpbuild.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "modernloop",
@@ -117,6 +117,6 @@
     "website": "http://modernloop.io",
     "email": "lydia@modernloop.io",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   }
 ]
