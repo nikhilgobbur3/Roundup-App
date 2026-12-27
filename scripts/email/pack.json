@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "slug": "spokn",
+    "name": "Spokn",
+    "one_liner": "AI-powered video platform for Internal Comms and HR teams ",
+    "batch": "Winter 2021",
+    "team_size": 20,
+    "locations": "New York City, NY, USA; Remote",
+    "website": "https://getspokn.com",
+    "email": "hello@getspokn.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "flowmingo",
+    "name": "Flowmingo",
+    "one_liner": "Free yet powerful AI interviewer & ATS that comes with free candidates",
+    "batch": "Winter 2021",
+    "team_size": 20,
+    "locations": "Singapore, Singapore; Ho Chi Minh City, Vietnam",
+    "website": "https://flowmingo.ai",
+    "email": "contact@flowmingo.ai",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "parallel-bio",
+    "name": "Parallel Bio",
+    "one_liner": "Using the immune system to cure disease",
+    "batch": "Summer 2021",
+    "team_size": 20,
+    "locations": "San Francisco, CA, USA",
+    "website": "http://parallel.bio",
+    "email": "careers@parallel.bio",
+    "email_type": "hr",
+    "draftTries": 1
+  },
+  {
+    "slug": "oneschema",
+    "name": "OneSchema",
+    "one_liner": "The AI Cowork for big data",
+    "batch": "Summer 2021",
+    "team_size": 20,
+    "locations": "San Francisco, CA, USA",
+    "website": "https://www.oneschema.co",
+    "email": "support@oneschema.co",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "feroot-security",
+    "name": "Feroot Security",
+    "one_liner": "AI-powered Compliance Platform for PCI 4, CCPA, HIPAA, CIPA, 50+ laws",
+    "batch": "Winter 2021",
+    "team_size": 24,
+    "locations": "Toronto, ON, Canada",
+    "website": "https://www.feroot.com",
+    "email": "hello@feroot.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "per-diem",
+    "name": "Per Diem",
+    "one_liner": "The AI operating system for restaurants",
+    "batch": "Winter 2021",
+    "team_size": 25,
+    "locations": "New York City, NY, USA; Remote",
+    "website": "https://tryperdiem.com",
+    "email": "work@tryperdiem.com",
+    "email_type": "hr",
+    "draftTries": 1
+  },
+  {
+    "slug": "spline",
+    "name": "Spline",
+    "one_liner": "Design and collaborate in multiple dimensions.",
+    "batch": "Winter 2021",
+    "team_size": 25,
+    "locations": "Reston, VA, USA; Remote",
+    "website": "http://spline.design",
+    "email": "jobs@spline.design",
+    "email_type": "hr",
+    "draftTries": 1
+  },
+  {
+    "slug": "openlayer",
+    "name": "Openlayer",
+    "one_liner": "The complete AI governance platform.",
+    "batch": "Summer 2021",
+    "team_size": 25,
+    "locations": "San Francisco, CA, USA",
+    "website": "https://openlayer.com",
+    "email": "support@openlayer.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "aoa-dx-inc",
+    "name": "AOA Dx",
+    "one_liner": "Blood Test for Early Detection of Ovarian Cancer ",
+    "batch": "Summer 2021",
+    "team_size": 25,
+    "locations": "Denver, CO, USA; Cambridge, MA, USA",
+    "website": "https://www.aoadx.com",
+    "email": "careers@aoadx.com",
+    "email_type": "hr",
+    "draftTries": 1
+  },
+  {
+    "slug": "rendalomaq",
+    "name": "RendaloMaq",
+    "one_liner": "Tech-powered equipment rentals in Latam.",
+    "batch": "Summer 2021",
+    "team_size": 25,
+    "locations": "Santiago, Santiago Metropolitan Region, Chile",
+    "website": "https://www.rendalomaq.com",
+    "email": "soporte.cl@rendalomaq.com",
+    "email_type": "contact",
+    "draftTries": 1
+  }
+]
