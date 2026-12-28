@@ -9,7 +9,7 @@
     "website": "https://getspokn.com",
     "email": "hello@getspokn.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "flowmingo",
@@ -21,7 +21,7 @@
     "website": "https://flowmingo.ai",
     "email": "contact@flowmingo.ai",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "parallel-bio",
@@ -33,7 +33,7 @@
     "website": "http://parallel.bio",
     "email": "careers@parallel.bio",
     "email_type": "hr",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "oneschema",
@@ -45,7 +45,7 @@
     "website": "https://www.oneschema.co",
     "email": "support@oneschema.co",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "feroot-security",
@@ -57,7 +57,7 @@
     "website": "https://www.feroot.com",
     "email": "hello@feroot.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "per-diem",
@@ -69,7 +69,7 @@
     "website": "https://tryperdiem.com",
     "email": "work@tryperdiem.com",
     "email_type": "hr",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "spline",
@@ -81,7 +81,7 @@
     "website": "http://spline.design",
     "email": "jobs@spline.design",
     "email_type": "hr",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "openlayer",
@@ -93,7 +93,7 @@
     "website": "https://openlayer.com",
     "email": "support@openlayer.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "aoa-dx-inc",
@@ -105,7 +105,7 @@
     "website": "https://www.aoadx.com",
     "email": "careers@aoadx.com",
     "email_type": "hr",
-    "draftTries": 1
+    "draftTries": 2
   },
   {
     "slug": "rendalomaq",
@@ -117,6 +117,6 @@
     "website": "https://www.rendalomaq.com",
     "email": "soporte.cl@rendalomaq.com",
     "email_type": "contact",
-    "draftTries": 1
+    "draftTries": 2
   }
 ]
