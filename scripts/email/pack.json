@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "slug": "archean-sciences",
+    "name": "Archean Sciences",
+    "one_liner": "Engineered neural tissue for human health and biohybrid computing.",
+    "batch": "Winter 2027",
+    "team_size": 3,
+    "locations": "Champaign, IL, USA",
+    "website": "https://archean.bio",
+    "email": "contact@archean.bio",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "artil",
+    "name": "Artil",
+    "one_liner": "Team of shared AI agents automating routine business work",
+    "batch": "Winter 2025",
+    "team_size": 3,
+    "locations": "London, England, United Kingdom",
+    "website": "https://artil.ai",
+    "email": "support@artil.ai",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "forevr",
+    "name": "Forevr",
+    "one_liner": "AI-assisted wedding planner for couples in Indonesia",
+    "batch": "Winter 2022",
+    "team_size": 20,
+    "locations": "Jakarta, Jakarta, Indonesia",
+    "website": "https://www.forevrtime.com",
+    "email": "contact@forevrtime.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "topline-pro",
+    "name": "Topline Pro",
+    "one_liner": "Generative AI powered Shopify for home service professionals",
+    "batch": "Winter 2021",
+    "team_size": 28,
+    "locations": "New York City, NY, USA; Boston, MA, USA",
+    "website": "https://www.toplinepro.com",
+    "email": "support@toplinepro.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "dashlabs-ai",
+    "name": "Dashlabs.ai",
+    "one_liner": "Software for medical laboratories and clinics",
+    "batch": "Winter 2021",
+    "team_size": 30,
+    "locations": "Manila, NCR, Philippines; Remote",
+    "website": "https://dashlabs.ai",
+    "email": "partner@dashlabs.ai",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "olaclick",
+    "name": "OlaClick",
+    "one_liner": "Restaurant Solution (E-commerce via WhatsApp + POS + CRM/Marketing)",
+    "batch": "Winter 2021",
+    "team_size": 30,
+    "locations": "Lima, Callao Region, Peru; Lima, Lima Province, Peru; Remote",
+    "website": "https://www.olaclick.com",
+    "email": "info@olaclick.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "customily",
+    "name": "Customily",
+    "one_liner": "Making it easy to sell personalized products online.",
+    "batch": "Summer 2021",
+    "team_size": 30,
+    "locations": "St. Louis, MO, USA; Remote",
+    "website": "http://www.customily.com",
+    "email": "hello@customily.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "kodex",
+    "name": "Kodex",
+    "one_liner": "Easiest way for companies to process data requests from governments",
+    "batch": "Summer 2021",
+    "team_size": 30,
+    "locations": "Boston, MA, USA; Remote",
+    "website": "https://www.kodexglobal.com",
+    "email": "info@kodexglobal.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "scispot-io",
+    "name": "Scispot",
+    "one_liner": "The Best Data Infrastructure for Biotechs",
+    "batch": "Summer 2021",
+    "team_size": 30,
+    "locations": "Kitchener, ON, Canada",
+    "website": "https://www.scispot.com",
+    "email": "team@scispot.io",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "vedabio",
+    "name": "VedaBio",
+    "one_liner": "CRISPR powered Diagnostics with results in minutes.",
+    "batch": "Summer 2021",
+    "team_size": 30,
+    "locations": "San Diego, CA, USA; Urbana, IL, USA",
+    "website": "https://www.vedabio.com",
+    "email": "careers@vedabio.com",
+    "email_type": "hr",
+    "draftTries": 1
+  }
+]
