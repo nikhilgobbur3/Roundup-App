@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "slug": "genuity",
+    "name": "Genuity",
+    "one_liner": "SaaS Platform to manage IT and buy business software ",
+    "batch": "Summer 2021",
+    "team_size": 31,
+    "locations": "Chicago, IL, USA",
+    "website": "https://gogenuity.com",
+    "email": "sales@gogenuity.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "briohr",
+    "name": "BrioHR",
+    "one_liner": "All-in-one HR management platform for SMEs",
+    "batch": "Winter 2021",
+    "team_size": 35,
+    "locations": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+    "website": "https://briohr.com",
+    "email": "careers@briohr.com",
+    "email_type": "hr",
+    "draftTries": 1
+  },
+  {
+    "slug": "vinco",
+    "name": "Vinco",
+    "one_liner": "Retaining employees in LatAm via education",
+    "batch": "Summer 2021",
+    "team_size": 35,
+    "locations": "Monterrey, N.L., Mexico",
+    "website": "https://www.vincoed.com",
+    "email": "hola@vincoed.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "signoz",
+    "name": "SigNoz",
+    "one_liner": "Open source alternative to DataDog ",
+    "batch": "Winter 2021",
+    "team_size": 38,
+    "locations": "San Francisco, CA, USA; Remote",
+    "website": "https://signoz.io",
+    "email": "hello@signoz.io",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "navattic",
+    "name": "Navattic",
+    "one_liner": "Interactive product demos",
+    "batch": "Winter 2021",
+    "team_size": 40,
+    "locations": "New York City, NY, USA",
+    "website": "https://www.navattic.com",
+    "email": "team@navattic.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "reshape-biotech",
+    "name": "Reshape Biotech",
+    "one_liner": "Robots that automate the everyday tasks of microbiologists.",
+    "batch": "Winter 2021",
+    "team_size": 40,
+    "locations": "Copenhagen, Denmark",
+    "website": "http://reshapebiotech.com",
+    "email": "contact@reshapebiotech.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "nash",
+    "name": "Nash",
+    "one_liner": "Nash is the digital logistics infrastructure for commerce",
+    "batch": "Summer 2021",
+    "team_size": 40,
+    "locations": "San Francisco, CA, USA",
+    "website": "https://www.usenash.com",
+    "email": "support@usenash.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "jabu",
+    "name": "JABU",
+    "one_liner": "B2B payments, transforming Africa's cash economy",
+    "batch": "Summer 2021",
+    "team_size": 40,
+    "locations": "Cape Town, WC, South Africa; Windhoek, Khomas Region, Namibia",
+    "website": "http://www.gojabu.com",
+    "email": "zambia@gojabu.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "authologic",
+    "name": "Authologic",
+    "one_liner": "eID-native identity infrastructure for regulated businesses",
+    "batch": "Winter 2021",
+    "team_size": 44,
+    "locations": "Warsaw, Masovian Voivodeship, Poland; Remote",
+    "website": "https://authologic.com",
+    "email": "contact@authologic.com",
+    "email_type": "contact",
+    "draftTries": 1
+  },
+  {
+    "slug": "remora",
+    "name": "Remora",
+    "one_liner": "Modular carbon capture",
+    "batch": "Winter 2021",
+    "team_size": 45,
+    "locations": "Detroit, MI, USA",
+    "website": "https://www.remoracarbon.com",
+    "email": "hello@remoracarbon.com",
+    "email_type": "contact",
+    "draftTries": 1
+  }
+]
